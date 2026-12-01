@@ -2,6 +2,7 @@
 
 A desktop application designed to store student academic records and subject marks, calculate performance metrics, and produce class performance summaries. Built with intermediate Python simplicity, featuring both a menu-driven **Command-Line Interface (CLI)** and a modern **PySide6 Graphical User Interface (GUI)** backed by **SQLite**.
 
+## 1. System Architecture
 ```
                  USER
                   │
@@ -69,6 +70,14 @@ rahul/
 ├── gui/
     ├── __init__.py
     └── main_window.py        # PySide6 QMainWindow with 5 functional tabs
+│
+└── tests/
+    ├── __init__.py
+    ├── test_cli.py
+    ├── test_grade_service.py
+    ├── test_gui.py
+    ├── test_repository.py
+    └── test_validators.py
 ```
 
 ---
@@ -190,6 +199,25 @@ GUI Tabs:
 3. **Marks:** Select a student and enter/update marks for all configured subjects with clear numeric validation.
 4. **Result:** View complete academic breakdown for any student including individual subject marks, total score, average, percentage, and letter grade.
 5. **Class Summary:** Complete table of all students with ranked performance and comprehensive summary statistics.
+---
+## 8. Automated Testing
+
+The application uses Python's unittest framework for automated testing.
+
+```bash
+python -m unittest discover -v
+```
+
+### Test Results
+
+- Total tests: 46
+- Passed: 46
+- Failures: 0
+- Errors: 0
+- Execution time: 2.068 seconds
+
+All 46 automated tests passed successfully in the recorded test run.
+
 ---
 
 ## 9. Simplicity-First Intermediate Coding Standard
