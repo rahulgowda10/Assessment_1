@@ -1,3 +1,9 @@
+# GenAI Acknowledgement:
+# I acknowledge the use of OpenAI ChatGPT
+# (https://chatgpt.com/) to review my code
+# and provide feedback on potential improvements.
+# The application code was written by me.
+
 """Input validation shared by the CLI and the PySide6 GUI.
 
 Every validator either returns a clean, normalised value or raises
