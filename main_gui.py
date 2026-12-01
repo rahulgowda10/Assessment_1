@@ -1,9 +1,3 @@
-# GenAI Acknowledgement:
-# I acknowledge the use of OpenAI ChatGPT
-# (https://chatgpt.com/) to review my code
-# and provide feedback on potential improvements.
-# The application code was written by me.
-
 """PySide6 Graphical User Interface entry point for Student Gradebook."""
 
 import sys
